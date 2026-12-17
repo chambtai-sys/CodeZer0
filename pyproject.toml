@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codezer0"
+version = "0.1.0"
+description = "CodeZer0 — the coding agent from zero. A small, provider-agnostic coding agent CLI."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Perseu and CodeZer0 contributors" }]
+keywords = ["coding-agent", "cli", "llm", "ai", "developer-tools"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Code Generators",
+]
+dependencies = []
+
+[project.scripts]
+codezer0 = "codezer0.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/chambtai-sys/CodeZer0"
+Repository = "https://github.com/chambtai-sys/CodeZer0"
+
+[tool.setuptools.packages.find]
+include = ["codezer0*"]
