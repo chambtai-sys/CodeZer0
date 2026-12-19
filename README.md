@@ -26,6 +26,12 @@ CodeZer0 is an original implementation inspired by three excellent agents:
 
 No code was copied from any of them; the design lessons were.
 
+## Trailer
+
+[![Watch the trailer](docs/trailer-poster.jpg)](docs/trailer.mp4)
+
+*Click the poster to watch — 36 seconds — zero dependencies, from zero.*
+
 ## Features
 
 - **Any model, anywhere** — OpenAI, OpenRouter, Ollama, LM Studio, vLLM,
